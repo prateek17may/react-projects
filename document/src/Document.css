@@ -1,0 +1,30 @@
+.body-container{
+    margin-bottom:20px;
+}
+
+.textarea{
+    width:100%;
+    padding:10px;
+    font-size:16px;
+}
+
+.document-container{
+    border:1px solid #ccc;
+    padding:10px;
+    min-height:200px;
+}
+.para{
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+.document-body{
+    white-space:pre-wrap;
+    word-wrap:break-word;
+}
+
+.paragraph-highlight-class{
+    background-color:blue;
+    color:white;
+    transition: background-color 2s ease-in-out;
+}
